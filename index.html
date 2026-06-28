@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Garante responsividade em dispositivos móveis -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio - Leonardo Antunes</title>
+  <!-- Link para o arquivo de estilos externo -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =============================================
+       MENU DE NAVEGAÇÃO FIXO NO TOPO
+       Visível em todas as seções da página
+  ============================================= -->
+  <header>
+    <nav class="navbar">
+      <!-- Nome/logo no canto esquerdo -->
+      <div class="nav-logo">Leonardo Antunes</div>
+
+      <!-- Botão hambúrguer para dispositivos móveis (controlado pelo JS) -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+
+      <!-- Links de navegação por âncoras -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#sobre">Sobre mim</a></li>
+        <li><a href="#formacao">Formação</a></li>
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+
+      <!-- Botão para alternar entre tema claro e escuro -->
+      <button class="tema-btn" id="temaBtn">🌙 Tema Escuro</button>
+    </nav>
+  </header>
+
+  <!-- =============================================
+       SEÇÃO 1 - SOBRE MIM
+  ============================================= -->
+  <section id="sobre" class="secao">
+    <div class="container">
+      <h1 class="secao-titulo">Sobre mim</h1>
+      <div class="sobre-conteudo">
+
+        <!-- Círculo com iniciais no lugar da foto -->
+        <div class="foto-placeholder">LA</div>
+
+        <div class="sobre-texto">
+          <h2>Leonardo Rogério da Silva Antunes</h2>
+          <p>Desenvolvedor Web em formação</p>
+          <p>
+            Estudante de Análise e Desenvolvimento de Sistemas na UNINTER,
+            apaixonado por tecnologia, código limpo e soluções criativas.
+            Busco minha primeira oportunidade na área de desenvolvimento web.
+          </p>
+
+          <!-- Informações pessoais -->
+          <h3>Informações Pessoais</h3>
+          <ul class="lista-info">
+            <li>📛 Nome: Leonardo Rogério da Silva Antunes</li>
+            <li>📍 Cidade: Bauru, SP</li>
+            <li>📧 E-mail: leoantunes.dev@gmail.com</li>
+            <li>💻 GitHub: <a href="https://github.com/leodev-x" target="_blank">github.com/leodev-x</a></li>
+          </ul>
+
+          <!-- Hobbies -->
+          <h3>Hobbies &amp; Interesses</h3>
+          <ul class="lista-hobbies">
+            <li>💻 Programação e projetos pessoais</li>
+            <li>📚 Leitura de livros técnicos e ficção científica</li>
+            <li>🎮 Games (especialmente RPGs e estratégia)</li>
+            <li>🚴 Ciclismo nos fins de semana</li>
+            <li>🎵 Música — aprendo violão nas horas vagas</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       SEÇÃO 2 - FORMAÇÃO
+  ============================================= -->
+  <section id="formacao" class="secao secao-cinza">
+    <div class="container">
+      <h2 class="secao-titulo">Formação</h2>
+
+      <!-- Formação Acadêmica -->
+      <h3 class="sub-titulo">🎓 Formação Acadêmica</h3>
+
+      <div class="card">
+        <div class="card-header">
+          <strong>Tecnólogo em Análise e Desenvolvimento de Sistemas</strong>
+          <span class="badge">Em andamento</span>
+        </div>
+        <p>UNINTER – Centro Universitário Internacional</p>
+        <p class="card-ano">2023 – cursando</p>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <strong>Ensino Médio Completo</strong>
+          <span class="badge badge-concluido">Concluído</span>
+        </div>
+        <p>Escola Estadual – Bauru, SP</p>
+        <p class="card-ano">2019 – 2022</p>
+      </div>
+
+      <!-- Cursos -->
+      <h3 class="sub-titulo">📋 Cursos e Certificações</h3>
+
+      <div class="card">
+        <div class="card-header">
+          <strong>🌐 Fundamentos de HTML, CSS e JavaScript</strong>
+          <span class="badge badge-concluido">Concluído</span>
+        </div>
+        <p>UNINTER – 2024 · 60h</p>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <strong>🐍 Python para Iniciantes</strong>
+          <span class="badge badge-concluido">Concluído</span>
+        </div>
+        <p>Curso em Vídeo – 2023 · 40h</p>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <strong>🗄️ Banco de Dados com MySQL</strong>
+          <span class="badge badge-concluido">Concluído</span>
+        </div>
+        <p>Curso em Vídeo – 2023 · 30h</p>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <strong>🔧 Git e GitHub do básico ao avançado</strong>
+          <span class="badge badge-concluido">Concluído</span>
+        </div>
+        <p>Udemy – 2024 · 12h</p>
+      </div>
+
+      <!-- Idiomas -->
+      <h3 class="sub-titulo">🌍 Idiomas</h3>
+      <div class="idiomas-grid">
+        <div class="idioma-card">
+          <p><strong>🇧🇷 Português</strong></p>
+          <p>Nativo</p>
+          <div class="barra-container">
+            <div class="barra" style="width: 100%;"></div>
+          </div>
+        </div>
+        <div class="idioma-card">
+          <p><strong>🇺🇸 Inglês</strong></p>
+          <p>Intermediário (B1)</p>
+          <div class="barra-container">
+            <div class="barra" style="width: 55%;"></div>
+          </div>
+        </div>
+        <div class="idioma-card">
+          <p><strong>🇪🇸 Espanhol</strong></p>
+          <p>Básico (A2)</p>
+          <div class="barra-container">
+            <div class="barra" style="width: 25%;"></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =============================================
+       SEÇÃO 3 - PORTFÓLIO
+  ============================================= -->
+  <section id="portfolio" class="secao">
+    <div class="container">
+      <h2 class="secao-titulo">Portfólio</h2>
+      <p class="secao-desc">Projetos que desenvolvi durante meu aprendizado.</p>
+
+      <div class="projetos-grid">
+
+        <!-- Projeto 1 -->
+        <div class="projeto-card">
+          <div class="projeto-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JS</span>
+          </div>
+          <h3>Calculadora Web</h3>
+          <p>
+            Calculadora funcional desenvolvida com HTML5, CSS3 e JavaScript puro.
+            Suporta as quatro operações básicas, percentual e histórico de cálculos.
+          </p>
+          <div class="projeto-links">
+            <a href="https://github.com/leodev-x/calculadora-web" target="_blank" class="btn-projeto">Ver código</a>
+            <a href="https://leodev-x.github.io/calculadora-web" target="_blank" class="btn-projeto btn-outline">Demo</a>
+          </div>
+        </div>
+
+        <!-- Projeto 2 -->
+        <div class="projeto-card">
+          <div class="projeto-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+          </div>
+          <h3>Landing Page – Cafeteria</h3>
+          <p>
+            Página de apresentação de uma cafeteria fictícia criada para praticar
+            layout responsivo com Flexbox e Grid e animações CSS.
+          </p>
+          <div class="projeto-links">
+            <a href="https://github.com/leodev-x/cafeteria-landing" target="_blank" class="btn-projeto">Ver código</a>
+            <a href="https://leodev-x.github.io/cafeteria-landing" target="_blank" class="btn-projeto btn-outline">Demo</a>
+          </div>
+        </div>
+
+        <!-- Projeto 3 -->
+        <div class="projeto-card">
+          <div class="projeto-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JS</span>
+          </div>
+          <h3>Jogo da Memória</h3>
+          <p>
+            Jogo da memória interativo com JavaScript puro. Possui animações de
+            virada de carta, contador de tentativas e cronômetro.
+          </p>
+          <div class="projeto-links">
+            <a href="https://github.com/leodev-x/jogo-memoria" target="_blank" class="btn-projeto">Ver código</a>
+            <a href="https://leodev-x.github.io/jogo-memoria" target="_blank" class="btn-projeto btn-outline">Demo</a>
+          </div>
+        </div>
+
+        <!-- Projeto 4 -->
+        <div class="projeto-card">
+          <div class="projeto-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JS</span>
+          </div>
+          <h3>Lista de Tarefas (To-Do)</h3>
+          <p>
+            Aplicação de lista de tarefas com funcionalidades de criar, marcar como
+            concluída e remover tarefas.
+          </p>
+          <div class="projeto-links">
+            <a href="https://github.com/leodev-x/todo-list" target="_blank" class="btn-projeto">Ver código</a>
+            <a href="https://leodev-x.github.io/todo-list" target="_blank" class="btn-projeto btn-outline">Demo</a>
+          </div>
+        </div>
+
+        <!-- Projeto 5 -->
+        <div class="projeto-card">
+          <div class="projeto-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JS</span>
+          </div>
+          <h3>Este Portfólio</h3>
+          <p>
+            O próprio portfólio que você está visualizando agora!
+            Desenvolvido como atividade prática da disciplina de Fundamentos da Programação Web.
+          </p>
+          <div class="projeto-links">
+            <a href="https://github.com/leodev-x/portfolio-leoantunes" target="_blank" class="btn-projeto">Ver código</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       SEÇÃO 4 - CONTATO
+  ============================================= -->
+  <section id="contato" class="secao secao-cinza">
+    <div class="container">
+      <h2 class="secao-titulo">Contato</h2>
+      <p class="secao-desc">Quer falar comigo? Preencha o formulário abaixo!</p>
+
+      <!-- Informações de contato direto -->
+      <div class="contato-info">
+        <p>📧 leoantunes.dev@gmail.com</p>
+        <p>📍 Bauru, SP – Brasil</p>
+        <p>💻 <a href="https://github.com/leodev-x" target="_blank">github.com/leodev-x</a></p>
+      </div>
+
+      <!-- Mensagem de sucesso (oculta por padrão, exibida pelo JS) -->
+      <div id="mensagemSucesso" class="mensagem-sucesso" style="display: none;">
+        ✅ Mensagem enviada com sucesso! Em breve entrarei em contato.
+      </div>
+
+      <!-- Formulário de contato — validado pelo JavaScript -->
+      <form id="formContato" class="formulario" novalidate>
+
+        <!-- Campo Nome -->
+        <div class="campo-grupo">
+          <label for="nome">Nome *</label>
+          <input type="text" id="nome" name="nome" placeholder="Seu nome completo" />
+          <span class="erro" id="erroNome"></span>
+        </div>
+
+        <!-- Campo E-mail -->
+        <div class="campo-grupo">
+          <label for="email">E-mail *</label>
+          <input type="email" id="email" name="email" placeholder="seu@email.com" />
+          <span class="erro" id="erroEmail"></span>
+        </div>
+
+        <!-- Campo Mensagem -->
+        <div class="campo-grupo">
+          <label for="mensagem">Mensagem *</label>
+          <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem aqui..."></textarea>
+          <span class="erro" id="erroMensagem"></span>
+        </div>
+
+        <button type="submit" class="btn-enviar">Enviar mensagem</button>
+
+      </form>
+    </div>
+  </section>
+
+  <!-- =============================================
+       RODAPÉ
+  ============================================= -->
+  <footer class="rodape">
+    <p>© 2025 Leonardo Rogério da Silva Antunes. Desenvolvido com HTML5, CSS3 e JavaScript puro.</p>
+    <p><a href="https://github.com/leodev-x" target="_blank">GitHub</a></p>
+  </footer>
+
+  <!-- Link para o arquivo JavaScript externo -->
+  <script src="script.js"></script>
+
+</body>
+</html>
